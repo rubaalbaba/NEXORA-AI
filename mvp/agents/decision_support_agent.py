@@ -8,6 +8,7 @@ from __future__ import annotations
 from typing import Any
 
 
+
 def _recommendation_for(item: dict[str, Any]) -> tuple[str, str]:
     evidence = item.get("evidence") or []
     evidence_text = " ".join(str(value).casefold() for value in evidence)
