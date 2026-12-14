@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from typing import Any, Callable
 
+
 from mvp.services.data_loader import (
     load_bpi2014_activities,
     load_bpi2014_changes,
